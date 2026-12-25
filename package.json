@@ -1,0 +1,1 @@
+{"name":"groundmemo-agentkit-provider","version":"0.1.0","description":"GroundMemo pre-trade and prediction-market checks as agent actions (x402, Base USDC, free preview first)","type":"module","main":"src/index.js","exports":{".":"./src/index.js"},"license":"MIT","keywords":["agentkit","x402","base","prediction-market","ai-agent","pre-trade"]}
